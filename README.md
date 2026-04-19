@@ -5,13 +5,13 @@ A premium, production-ready interactive algorithm visualizer designed to combine
 **Live Demo:**  
 https://algo-flow-interactive-algorithm-vis.vercel.app
 
-## 🎯 Overview
+## Overview
 
 AlgoFlow goes beyond typical visualizers by explaining *why* steps happen, not just *what* happens. It features a modern, handcrafted UI built with React, D3, Framer Motion, and Zustand.
 
 With support for 10 core algorithms spanning Array Sorting, Graph Traversal, Tree Traversal, and Dynamic Programming, AlgoFlow helps developers build an intuitive understanding of complex data structures and algorithmic patterns.
 
-## ✨ Core Features
+## Core Features
 
 *   **Intelligent Execution Engine:** Step forward, step backward, pause, and auto-play seamlessly. Time-travel debugging lets you instantly see previous execution states.
 *   **High-Fidelity Visualizations:**
@@ -19,12 +19,12 @@ With support for 10 core algorithms spanning Array Sorting, Graph Traversal, Tre
     *   SVG Force-Directed Graphs for BFS/DFS
     *   Binary Search Trees for Inorder Traversal
     *   Real-time DP Tables with Recurrence Relation overlay
-*   **🧠 Thinking Mode:** Displays AI-assisted, per-step reasoning explaining the logic, pattern, and decision-making behind the current execution phase.
+*   **Thinking Mode:** Displays AI-assisted, per-step reasoning explaining the logic, pattern, and decision-making behind the current execution phase.
 *   **Code ↔ Execution Sync:** A synchronized Python code panel highlights the exact active line and updates the live variable inspector on every tick.
 *   **Speed Controls:** Seamlessly adjust execution speed (¼× to 4×) on the fly.
 *   **Keyboard Shortcuts:** Intuitive control (`Space` for play/pause, `←`/`→` for stepping, `esc` to close panels).
 
-## 🧩 Supported Algorithms
+## Supported Algorithms
 
 | Algorithm | Pattern | Space / Time Complexity |
 | :--- | :--- | :--- |
@@ -39,7 +39,7 @@ With support for 10 core algorithms spanning Array Sorting, Graph Traversal, Tre
 | **Inorder Traversal** | Tree Traversal | Time: `O(n)` | Space: `O(h)` |
 | **Fibonacci (DP)** | Dynamic Programming | Time: `O(n)` | Space: `O(n)` |
 
-## 🧱 Tech Stack
+## Tech Stack
 
 *   **Frontend Framework:** React 18 & Vite
 *   **State Management:** Zustand
@@ -47,7 +47,7 @@ With support for 10 core algorithms spanning Array Sorting, Graph Traversal, Tre
 *   **Styling:** Custom CSS Variables & Tokens (Zero boilerplate/framework)
 *   **Architecture:** Component-based, cleanly decoupled Parsing Engine, State Machine, and Render Layer.
 
-## 🚀 Getting Started
+## Getting Started
 
 Ensure you have Node.js (v18+) installed.
 
@@ -68,7 +68,7 @@ npm run dev
 
 The app will start at `http://localhost:5173` (or the next available port).
 
-## 📂 Architecture Overview
+## Architecture Overview
 
 ```text
 algoflow/
