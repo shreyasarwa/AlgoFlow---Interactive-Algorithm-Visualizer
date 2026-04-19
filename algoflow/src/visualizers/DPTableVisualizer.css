@@ -1,0 +1,144 @@
+.dp-viz {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: var(--space-6);
+  gap: var(--space-5);
+}
+
+.dp-viz--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.dp-viz__status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dp-viz__note {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  font-family: var(--font-mono);
+  padding: 4px var(--space-3);
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.dp-viz__label {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.dp-viz__table-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  overflow-x: auto;
+}
+
+.dp-viz__row {
+  display: flex;
+  gap: 6px;
+}
+
+.dp-viz__row--header .dp-viz__cell {
+  font-size: 10px;
+  color: var(--color-text-muted);
+  border-color: transparent;
+  background: transparent;
+  height: 24px;
+  justify-content: center;
+}
+
+.dp-viz__cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-secondary);
+  background: var(--color-surface-2);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dp-viz__cell--empty {
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+}
+
+.dp-viz__cell-empty {
+  opacity: 0.3;
+  font-size: var(--text-sm);
+}
+
+.dp-viz__cell--filled {
+  color: var(--color-text-primary);
+  background: var(--color-surface-3);
+  border-color: var(--color-border);
+}
+
+.dp-viz__cell--current {
+  color: white;
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  box-shadow: 0 0 20px var(--color-accent-glow);
+}
+
+.dp-viz__cell--prev {
+  color: var(--color-cyan);
+  border-color: var(--color-cyan);
+  background: var(--color-cyan-dim);
+}
+
+.dp-viz__recurrence {
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.dp-viz__recurrence-text {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+}
+
+/* Bar chart */
+.dp-viz__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 100px;
+  padding: var(--space-2) 0;
+}
+
+.dp-viz__bar {
+  flex: 1;
+  background: var(--color-surface-3);
+  border-radius: 3px 3px 0 0;
+  min-height: 4px;
+  transition: height 0.3s ease;
+}
+
+.dp-viz__bar--filled {
+  background: var(--color-border);
+}
+
+.dp-viz__bar--active {
+  background: var(--color-accent);
+  box-shadow: 0 0 12px var(--color-accent-glow);
+}
