@@ -2,8 +2,6 @@
 
 A premium, production-ready interactive algorithm visualizer designed to combine algorithm execution, AI-assisted reasoning, debugging intelligence, and interview preparation. 
 
-![AlgoFlow Preview](./algoflow/public/favicon.svg)
-
 ## 🎯 Overview
 
 AlgoFlow goes beyond typical visualizers by explaining *why* steps happen, not just *what* happens. It features a modern, handcrafted UI built with React, D3, Framer Motion, and Zustand.
